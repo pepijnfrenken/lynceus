@@ -1,4 +1,8 @@
+<p align="center"><img src="assets/banner.svg" alt="lynceus banner" width="100%"></p>
+
 # lynceus
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue.svg) [![CI](https://github.com/pepijnfrenken/lynceus/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/pepijnfrenken/lynceus/actions/workflows/ci.yml)
 
 <p align="center">
   <img src="assets/lynceus-mascot.svg" alt="A friendly robot inspecting highlighted writing in a terminal window" width="820">
@@ -634,4 +638,4 @@ Register the detector in `lynceus/detectors/__init__.py` so it becomes available
 
 ## License
 
-`lynceus` is released under the MIT License. See [`LICENSE`](LICENSE).
+`lynceus` is released under the MIT + NO CLAUDE License (MITNC-1.0), SPDX identifier `LicenseRef-MITNC-1.0`: MIT terms for everyone except Anthropic, PBC, source-available and not OSI-approved. See [`./LICENSE`](./LICENSE) and <https://github.com/the-shop/mitnc>.
